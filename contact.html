@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Bhuvana R | Send a Message</title>
+  <meta name="description" content="Contact Bhuvana R about software development, projects and learning opportunities.">
+  <meta name="author" content="Bhuvana R">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#4429b3">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact Bhuvana R | Send a Message">
+  <meta property="og:description" content="Contact Bhuvana R about software development, projects and learning opportunities.">
+  <meta name="twitter:card" content="summary">
+  <!-- After deploying, add: <link rel="canonical" href="https://YOUR-DOMAIN/contact.html"> -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html">Bhuvana R</a>
+      <button type="button" class="theme-toggle" aria-pressed="false" hidden>Dark mode</button>
+      <nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1">
+    <h1>Contact me</h1>
+    <p>This demo checks your message in the browser. It does not send or store it.</p>
+    <form id="contact" method="post" aria-label="Contact">
+      <div class="field">
+        <label for="name">Name (required)</label>
+        <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+        <p class="error" id="name-error"></p>
+      </div>
+      <div class="field">
+        <label for="email">Email (required)</label>
+        <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+        <p class="error" id="email-error"></p>
+      </div>
+      <div class="field">
+        <label for="message">Message (required)</label>
+        <textarea id="message" name="message" rows="6" required minlength="10" aria-describedby="message-error"></textarea>
+        <p class="error" id="message-error"></p>
+      </div>
+      <button type="submit" class="button">Check message</button>
+      <p id="status" role="status"></p>
+    </form>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>&copy; 2026 Bhuvana R</p>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
